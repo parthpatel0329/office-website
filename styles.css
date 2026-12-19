@@ -1,0 +1,310 @@
+/* Fonts and icons are bundled locally in /fonts */
+@font-face { font-family: 'Cinzel'; src: url('fonts/cinzel-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cinzel'; src: url('fonts/cinzel-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Libre Baskerville'; src: url('fonts/libre-baskerville-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('fonts/poppins-latin-300-normal.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('fonts/poppins-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('fonts/poppins-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('fonts/poppins-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('fonts/poppins-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'FA Brands'; src: url('fonts/fa-brands-400.woff2') format('woff2'); font-weight: 400; font-display: block; }
+.fab { font-family: 'FA Brands'; font-style: normal; font-weight: 400; line-height: 1; -webkit-font-smoothing: antialiased; }
+.fa-facebook-f::before { content: "\f39e"; }
+.fa-twitter::before { content: "\f099"; }
+.fa-instagram::before { content: "\f16d"; }
+.fa-pinterest-p::before { content: "\f231"; }
+
+:root {
+  --navy: #0e2b65;
+  --navy-text: #142c66;
+  --page-bg: #dfebfd;
+  --contact-bg: #c6d5ee;
+  --brand-blue: #2b5dc7;
+  --text: #1a1a1a;
+  --muted: #555;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: var(--page-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+ul { list-style: none; }
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Header ---------- */
+.site-header { padding: 14px 0; }
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-right: auto;
+}
+
+.brand-logo { width: 96px; height: auto; }
+
+.brand-name {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-weight: 700;
+  font-size: 36px;
+  letter-spacing: 0.5px;
+  color: #111;
+  white-space: nowrap;
+}
+
+.social {
+  display: flex;
+  gap: 6px;
+  margin-right: 8%;
+}
+
+.social-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+}
+
+.header-badge { height: 132px; width: auto; }
+.header-badge.ncqa { margin-right: 6%; }
+
+/* ---------- Hero ---------- */
+.hero-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1316 / 614;
+  object-fit: cover;
+}
+
+/* ---------- Services & Insurance ---------- */
+.info { padding: 18px 0 48px; }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 3px 1fr;
+  gap: 0 48px;
+  padding: 0 4%;
+}
+
+.divider {
+  background: #9aaed2;
+  width: 3px;
+  margin-top: 46px;
+  margin-bottom: 0;
+}
+
+.eyebrow {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 21px;
+  color: var(--navy-text);
+  font-variant: small-caps;
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-title {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 44px;
+  color: var(--navy-text);
+  margin-bottom: 20px;
+  line-height: 1.15;
+}
+
+.insurance-title { margin-bottom: 14px; }
+
+.intro {
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 1.25;
+  color: var(--navy-text);
+  margin-bottom: 36px;
+}
+
+.bullets li {
+  font-weight: 600;
+  font-size: 27px;
+  color: var(--navy-text);
+  line-height: 1.6;
+}
+
+.bullets li::before {
+  content: "• ";
+}
+
+/* ---------- Contact ---------- */
+.contact {
+  background: var(--contact-bg);
+  padding: 76px 0 90px;
+  text-align: center;
+}
+
+.contact-kicker {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.contact-title {
+  font-family: 'Cinzel', serif;
+  font-weight: 400;
+  font-size: 52px;
+  color: var(--navy);
+  letter-spacing: 1px;
+}
+
+.contact-sub {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 12px 0 30px;
+}
+
+.contact-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--navy);
+  text-align: left;
+  margin: 0 -1px;
+}
+
+.contact-col { padding: 48px 36px 48px 40px; }
+.contact-col + .contact-col { border-left: 1px solid var(--navy); }
+
+.contact-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+  min-height: 140px;
+}
+
+.contact-logo { width: 82px; }
+.contact-brand .brand-name { font-size: 26px; }
+.contact-badge { height: 140px; width: auto; }
+
+.location + .location { margin-top: 44px; }
+
+.row {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.row + .row { margin-top: 18px; }
+
+.icon {
+  width: 54px;
+  height: 54px;
+  color: var(--navy);
+}
+
+.address {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: #3b4a6b;
+  margin: 4px 0 12px;
+}
+
+.detail {
+  font-size: 16px;
+  color: #222;
+  margin-bottom: 14px;
+}
+
+.detail strong { font-weight: 600; color: #000; }
+
+.hours-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+  margin: 12px 0 26px;
+}
+
+.hours {
+  display: flex;
+  gap: 34px;
+  font-size: 16px;
+  font-weight: 300;
+  color: #333;
+}
+.hours li { margin-bottom: 14px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .brand-name { font-size: 28px; }
+  .brand-logo { width: 76px; }
+  .header-badge { height: 104px; }
+  .social { margin-right: 2%; }
+  .header-badge.ncqa { margin-right: 2%; }
+  .section-title { font-size: 36px; }
+  .bullets li { font-size: 22px; }
+  .hours { gap: 24px; font-size: 15px; }
+}
+
+@media (max-width: 900px) {
+  .header-inner { flex-wrap: wrap; justify-content: center; }
+  .brand { margin-right: 0; width: 100%; justify-content: center; }
+  .social { margin-right: 0; }
+  .header-badge { height: 90px; }
+  .header-badge.ncqa { margin-right: 0; }
+
+  .info-grid { grid-template-columns: 1fr; gap: 36px; padding: 0; }
+  .divider { display: none; }
+  .eyebrow { text-align: left; }
+
+  .contact-box { grid-template-columns: 1fr; }
+  .contact-col + .contact-col { border-left: 0; border-top: 1px solid var(--navy); }
+}
+
+@media (max-width: 560px) {
+  .container { padding: 0 14px; }
+  .brand-name { font-size: 22px; }
+  .brand-logo { width: 60px; }
+  .header-badge { height: 62px; }
+  .social-icon { width: 26px; height: 26px; font-size: 13px; }
+  .social { gap: 4px; }
+  .eyebrow { font-size: 17px; margin-bottom: 20px; }
+  .section-title { font-size: 28px; }
+  .bullets li { font-size: 18px; }
+  .intro { font-size: 16px; }
+  .contact-title { font-size: 32px; }
+  .contact-kicker { font-size: 18px; }
+  .contact-col { padding: 32px 18px; }
+  .contact-brand { flex-wrap: wrap; min-height: 0; }
+  .contact-badge { height: 100px; }
+  .row { grid-template-columns: 40px 1fr; gap: 14px; }
+  .icon { width: 40px; height: 40px; }
+  .address { font-size: 16px; }
+  .hours { flex-direction: column; gap: 0; }
+  .hours li { margin-bottom: 8px; }
+  .header-inner { gap: 12px; }
+  .contact-brand { flex-wrap: nowrap; }
+  .contact-logo { width: 56px; }
+  .contact-brand .brand-name { font-size: 19px; }
+  .contact-badge { height: 84px; }
+}
